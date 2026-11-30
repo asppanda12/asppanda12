@@ -15,11 +15,6 @@ I build AI systems that protect revenue and keep the business running.
 
 ---
 
-### Now · Machine Learning Engineer at Flutter Entertainment
-
-
-Previously at **Tiger Analytics** (TiDE forecasting services, agentic RAG forecasting, ML CI/CD) and **Polynomial.ai** (real-time transcription cut from 5 s to 500 ms).
-
 ### Selected projects
 
 | Project | What it does |
