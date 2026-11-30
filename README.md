@@ -9,9 +9,7 @@
 I build AI systems that protect revenue and keep the business running,<br/>
 from autonomous risk analysis on a trading platform to agents that repair failed data pipelines.
 
-[Portfolio](https://asppanda12.github.io/portfolio/) ·
 [LinkedIn](https://www.linkedin.com/in/sameerkumarpanda) ·
-[Résumé](https://asppanda12.github.io/portfolio/Sameer_Kumar_Panda_Resume.pdf) ·
 [Email](mailto:panda.sameerkr@gmail.com)
 
 </div>
@@ -20,10 +18,6 @@ from autonomous risk analysis on a trading platform to agents that repair failed
 
 ### Now · Machine Learning Engineer at Flutter Entertainment
 
-- **Autonomous AI risk analyst:** deep-learning and gradient-based models with agentic reasoning; automates most of the risk-analysis workflow so analysts focus on high-value trading calls.
-- **Autonomous pipeline-recovery agent:** reasons over a knowledge graph of 50+ repositories to trace Databricks failures to their root cause, writes and validates a fix, and raises a PR for human review.
-- **Real-time recommendation engine:** 10M+ behavioral events, cold-start ready, retrained every 15 minutes.
-- **GenAI observability:** automated validation and schema checks; ~60% less debugging time.
 
 Previously at **Tiger Analytics** (TiDE forecasting services, agentic RAG forecasting, ML CI/CD) and **Polynomial.ai** (real-time transcription cut from 5 s to 500 ms).
 
