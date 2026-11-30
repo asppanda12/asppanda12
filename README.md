@@ -6,8 +6,7 @@
 
 **Machine Learning Engineer · AI Researcher**
 
-I build AI systems that protect revenue and keep the business running,<br/>
-from autonomous risk analysis on a trading platform to agents that repair failed data pipelines.
+I build AI systems that protect revenue and keep the business running.
 
 [LinkedIn](https://www.linkedin.com/in/sameerkumarpanda) ·
 [Email](mailto:panda.sameerkr@gmail.com)
